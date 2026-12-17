@@ -1,0 +1,163 @@
+{
+    "Total_Employees": 1020,
+    "Employee_Counts": {
+        "by_department": {
+            "DevOps": 189,
+            "Finance": 170,
+            "Admin": 166,
+            "Cloud Tech": 146,
+            "Sales": 178,
+            "HR": 171
+        },
+        "by_status": {
+            "Active": 352,
+            "Pending": 356,
+            "Inactive": 312
+        }
+    },
+    "Salary_Statistics": {
+        "DevOps": {
+            "average": 86016.02,
+            "highest": 119586.11,
+            "lowest": 50568.35
+        },
+        "Finance": {
+            "average": 82240.61,
+            "highest": 118672.76,
+            "lowest": 50060.73
+        },
+        "Admin": {
+            "average": 85191.92,
+            "highest": 119574.27,
+            "lowest": 50110.66
+        },
+        "Cloud Tech": {
+            "average": 84923.04,
+            "highest": 119971.65,
+            "lowest": 50047.32
+        },
+        "Sales": {
+            "average": 86896.68,
+            "highest": 119801.3,
+            "lowest": 50288.67
+        },
+        "HR": {
+            "average": 85473.64,
+            "highest": 119890.35,
+            "lowest": 50557.84
+        }
+    },
+    "Top_5_Active_Employees": [
+        {
+            "Employee_ID": "EMP1712",
+            "Full_Name": "Grace Smith",
+            "Department": "HR",
+            "Salary": 119890.35
+        },
+        {
+            "Employee_ID": "EMP1439",
+            "Full_Name": "Bob Williams",
+            "Department": "Sales",
+            "Salary": 119801.3
+        },
+        {
+            "Employee_ID": "EMP1444",
+            "Full_Name": "Grace Brown",
+            "Department": "DevOps",
+            "Salary": 119586.11
+        },
+        {
+            "Employee_ID": "EMP1896",
+            "Full_Name": "Charlie Miller",
+            "Department": "Cloud Tech",
+            "Salary": 119389.15
+        },
+        {
+            "Employee_ID": "EMP1241",
+            "Full_Name": "Charlie Davis",
+            "Department": "HR",
+            "Salary": 118959.28
+        }
+    ],
+    "Employees_By_Year": {
+        "2020": 203,
+        "2021": 189,
+        "2022": 183,
+        "2023": 228,
+        "2024": 217
+    },
+    "Largest_Region": {
+        "Region": "California",
+        "Employee_Count": 187
+    },
+    "Email_Analysis": {
+        "Repeated_Email_Count": 64,
+        "Affected_Employees": 1020,
+        "Repeated_Emails": {
+            "bob.davis@example.com": 17,
+            "bob.brown@example.com": 18,
+            "alice.jones@example.com": 7,
+            "eva.davis@example.com": 21,
+            "frank.williams@example.com": 11,
+            "alice.garcia@example.com": 17,
+            "frank.jones@example.com": 19,
+            "bob.jones@example.com": 20,
+            "frank.davis@example.com": 17,
+            "charlie.johnson@example.com": 12,
+            "david.williams@example.com": 14,
+            "david.davis@example.com": 13,
+            "heidi.williams@example.com": 12,
+            "grace.williams@example.com": 19,
+            "grace.jones@example.com": 15,
+            "alice.brown@example.com": 16,
+            "grace.garcia@example.com": 18,
+            "charlie.garcia@example.com": 18,
+            "charlie.williams@example.com": 14,
+            "bob.miller@example.com": 16,
+            "david.garcia@example.com": 15,
+            "david.miller@example.com": 14,
+            "frank.miller@example.com": 14,
+            "heidi.johnson@example.com": 20,
+            "charlie.jones@example.com": 22,
+            "bob.smith@example.com": 15,
+            "charlie.brown@example.com": 19,
+            "grace.johnson@example.com": 14,
+            "heidi.miller@example.com": 12,
+            "grace.smith@example.com": 23,
+            "frank.smith@example.com": 25,
+            "eva.williams@example.com": 15,
+            "bob.williams@example.com": 16,
+            "alice.johnson@example.com": 15,
+            "bob.garcia@example.com": 20,
+            "eva.brown@example.com": 20,
+            "alice.davis@example.com": 15,
+            "alice.miller@example.com": 15,
+            "grace.miller@example.com": 13,
+            "charlie.davis@example.com": 16,
+            "frank.garcia@example.com": 19,
+            "alice.smith@example.com": 18,
+            "charlie.smith@example.com": 13,
+            "bob.johnson@example.com": 11,
+            "grace.brown@example.com": 27,
+            "david.johnson@example.com": 21,
+            "david.brown@example.com": 17,
+            "grace.davis@example.com": 11,
+            "frank.brown@example.com": 22,
+            "david.jones@example.com": 7,
+            "heidi.garcia@example.com": 15,
+            "eva.miller@example.com": 21,
+            "frank.johnson@example.com": 15,
+            "eva.jones@example.com": 21,
+            "eva.garcia@example.com": 14,
+            "heidi.jones@example.com": 20,
+            "eva.johnson@example.com": 10,
+            "david.smith@example.com": 15,
+            "alice.williams@example.com": 14,
+            "heidi.smith@example.com": 13,
+            "heidi.davis@example.com": 10,
+            "heidi.brown@example.com": 9,
+            "charlie.miller@example.com": 11,
+            "eva.smith@example.com": 14
+        }
+    }
+}
